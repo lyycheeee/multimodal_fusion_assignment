@@ -1,0 +1,8 @@
+Collecting faiss-cpu
+  Downloading faiss_cpu-1.13.2-cp310-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (7.6 kB)
+Requirement already satisfied: numpy<3.0,>=1.25.0 in /root/anaconda3/envs/3d-uir/lib/python3.10/site-packages (from faiss-cpu) (1.26.4)
+Requirement already satisfied: packaging in /root/anaconda3/envs/3d-uir/lib/python3.10/site-packages (from faiss-cpu) (25.0)
+Downloading faiss_cpu-1.13.2-cp310-abi3-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (23.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 23.8/23.8 MB 4.2 MB/s  0:00:05
+Installing collected packages: faiss-cpu
+Successfully installed faiss-cpu-1.13.2
